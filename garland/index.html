@@ -24,12 +24,6 @@
        
       }
     </style>
-	<script>
-        document.querySelectorAll('img[id^="lamp_light_"]').forEach(lamp => {
-        const randomDelay = Math.random() * 10;
-        lamp.style.animationDelay = `-${randomDelay}s`;
-        });
-    </script>
   </head>
   <body>
     <div style="width: 1920px; height: 200px; position: absolute; outline: 0px solid #ff0000; overflow: hidden; perspective: 800px;">
@@ -80,5 +74,11 @@
       <img id="lamp_light_21" src="./img/light.png" style="position: absolute; opacity: 1; z-index: 2; height: 128px; width: 120px; transform: matrix(1, 0, 0, 1, 1743, 3);">
       <img id="lamp_light_22" src="./img/light.png" style="position: absolute; opacity: 1; z-index: 2; height: 128px; width: 120px; transform: matrix(0.99756, 0.06975, -0.06975, 0.99756, 1818, 12);">
     </div>
+	<script>
+        document.querySelectorAll('img[id^="lamp_light_"]').forEach(lamp => {
+        const randomDelay = Math.random() * 10;
+        lamp.style.animationDelay = `-${randomDelay}s`;
+        });
+    </script>
   </body>
 </html>
