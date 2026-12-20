@@ -24,6 +24,12 @@
        
       }
     </style>
+	<script>
+        document.querySelectorAll('img[id^="lamp_light_"]').forEach(lamp => {
+        const randomDelay = Math.random() * 10;
+        lamp.style.animationDelay = `-${randomDelay}s`;
+        });
+    </script>
   </head>
   <body>
     <div style="width: 1920px; height: 200px; position: absolute; outline: 0px solid #ff0000; overflow: hidden; perspective: 800px;">
